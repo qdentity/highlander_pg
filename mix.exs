@@ -5,7 +5,7 @@ defmodule HighlanderPg.MixProject do
     [
       app: :highlander_pg,
       version: "1.0.8",
-      elixir: "~> 1.14",
+      elixir: "~> 1.15",
       elixirc_paths: elixirc_paths(Mix.env()),
       package: package(),
       start_permanent: Mix.env() == :prod,
